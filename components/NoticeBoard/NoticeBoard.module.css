@@ -1,0 +1,31 @@
+.board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  
+    gap: 1.5rem;
+  
+    width: 100%;
+    max-width: 900px;
+  }
+  
+  .note {
+    min-height: 140px;
+  
+    border: 1px solid rgba(255,255,255,0.08);
+  
+    padding: 1.25rem;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    text-align: center;
+  
+    font-family: var(--font-plex);
+    font-size: 0.95rem;
+    line-height: 1.6;
+  
+    color: rgba(255,255,255,0.85);
+  
+    background: rgba(255,255,255,0.02);
+  }
