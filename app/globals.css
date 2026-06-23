@@ -37,3 +37,14 @@ main {
   margin: 0 auto;
   padding-inline: 2rem;
 }
+
+.page {
+  min-height: 100vh;
+}
+
+.hero {
+  width: min(1440px, 100%);
+  margin: 0 auto;
+
+  padding: 10rem 4rem 6rem;
+}
