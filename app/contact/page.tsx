@@ -1,54 +1,27 @@
 import ContactBoard from "@/components/ContactBoard/ContactBoard";
-import styles from "./Contact.module.css";
+import PageHero from "@/components/PageHero/PageHero";
 
 export default function ContactPage() {
   return (
-    <main className="page">
-      <section className="hero">
+    <>
+      <PageHero
+        section="CONTACT"
+        title={`Let's
+                connect.`}
+        description={`We love talking,
+                    but right now we're all ears.
+                    and ideas.
+                    and problems.
+                    and possibilities.
 
-        <span className={styles.sectionLabel}>
-          05 / CONTACT
-        </span>
+                    Reach out,
+                    we'd love to hear about
+                    what you're working on.
+                    Pick a line,
+                    start the conversation.`}
+/>
 
-        <h1 className={styles.heroTitle}>
-          Let's connect.
-        </h1>
-
-        <div className={styles.introCopy}>
-  <p>
-    We love talking,
-    <br />
-    but right now we're all ears.
-    <br />
-    and ideas.
-    <br />
-    and problems.
-    <br />
-    and possibilities.
-  </p>
-
-  <br />
-
-  <p>
-    Reach out,
-    <br />
-    we'd love to hear about
-    <br />
-    what you're working on.
-  </p>
-
-  <br />
-
-  <p>
-    Pick a line,
-    <br />
-    start the conversation.
-  </p>
-</div>
-
-        <ContactBoard />
-
-      </section>
-    </main>
+      <ContactBoard />
+    </>
   );
 }

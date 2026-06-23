@@ -1,0 +1,35 @@
+.hero {
+    min-height: 100vh;
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 12rem;
+    padding-inline: 4rem;
+  
+    max-width: 900px;
+  }
+  
+  .sectionLabel {
+    font-size: 1rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+  
+  .title {
+    font-size: clamp(3rem, 6vw, 6rem);
+    font-weight: 800;
+    line-height: 0.95;
+    white-space: pre-line;
+  }
+  
+  .description {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+    max-width: 40ch;
+    white-space: pre-line;
+  }
+
+  

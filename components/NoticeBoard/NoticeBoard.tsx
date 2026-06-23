@@ -1,4 +1,6 @@
 import styles from "./NoticeBoard.module.css";
+import PageHero from "@/components/PageHero/PageHero";
+
 
 const notes = [
   "We don't follow trends.\nWe follow questions.",
