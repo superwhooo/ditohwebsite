@@ -1,0 +1,46 @@
+.gridSection {
+    min-height: 100vh;
+  
+    display: flex;
+    align-items: center;
+  
+    padding: 4rem;
+  }
+  
+  .grid {
+    width: 100%;
+  
+    display: grid;
+  
+    grid-template-columns: repeat(4, 1fr);
+  
+    gap: 1.5rem;
+  }
+  
+  .card {
+    aspect-ratio: 1;
+  
+    border: 1px solid rgba(255,255,255,0.1);
+  
+    background: rgba(255,255,255,0.02);
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    transition: all 0.2s ease;
+  }
+  
+  .card:hover {
+    border-color: var(--color-accent);
+  
+    transform: translateY(-4px);
+  }
+  
+  .card span {
+    font-family: var(--font-display);
+  
+    font-size: 1.5rem;
+  
+    text-transform: uppercase;
+  }
