@@ -1,0 +1,24 @@
+.layout {
+  min-height: 100vh;
+
+  display: grid;
+  grid-template-columns: 420px 1fr;
+
+  gap: 4rem;
+
+  padding-inline: 4rem;
+}
+
+.heroColumn {
+  position: sticky;
+  top: 0;
+
+  height: 100vh;
+}
+
+.contentColumn {
+  min-height: 100vh;
+  min-width: 0;
+
+  padding-top: 8rem;
+}

@@ -1,14 +1,16 @@
 import ContactBoard from "@/components/ContactBoard/ContactBoard";
 import PageHero from "@/components/PageHero/PageHero";
+import PageLayout from "@/components/PageLayout/PageLayout";
 
 export default function ContactPage() {
   return (
-    <>
-      <PageHero
-        section="CONTACT"
-        title={`Let's
+    <PageLayout
+      hero={
+        <PageHero
+          section="CONTACT"
+          title={`Let's
                 connect.`}
-        description={`We love talking,
+          description={`We love talking,
                     but right now we're all ears.
                     and ideas.
                     and problems.
@@ -19,9 +21,11 @@ export default function ContactPage() {
                     what you're working on.
                     Pick a line,
                     start the conversation.`}
-/>
-
+        />
+      }
+    >
       <ContactBoard />
-    </>
+    </PageLayout>
+    
   );
 }

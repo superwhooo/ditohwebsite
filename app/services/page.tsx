@@ -1,10 +1,12 @@
 import PageHero from "@/components/PageHero/PageHero";
+import PageLayout from "@/components/PageLayout/PageLayout";
 import ToolGrid from "@/components/ToolGrid/ToolGrid";
 
 export default function ServicesPage() {
   return (
-    <>
-      <PageHero
+    <PageLayout
+      hero={
+        <PageHero
         section="SERVICES"
         title={`Our tools.
                 Your advantage.`}
@@ -13,8 +15,9 @@ export default function ServicesPage() {
                 One objective—
                 Build what matters.`}
 />
-
+      }
+    >
       <ToolGrid />
-    </>
+    </PageLayout>
   );
 }

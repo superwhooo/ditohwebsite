@@ -5,27 +5,33 @@
     flex-direction: column;
     justify-content: flex-start;
     padding-top: 12rem;
-    padding-inline: 4rem;
-  
-    max-width: 900px;
+    max-width: 750px;
   }
   
   .sectionLabel {
+    
+    font-family: var(--font-mono);
     font-size: 1rem;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--color-accent);
+    padding-bottom: 1rem;
   }
   
   .title {
-    font-size: clamp(3rem, 6vw, 6rem);
-    font-weight: 800;
+    font-size: clamp(2rem, 2.5vw, 4rem);
+    font-family: var(--font-mono);
+    font-weight: 300;
     line-height: 0.95;
     white-space: pre-line;
+    max-width: 15ch;
   }
   
   .description {
-    font-size: 1.5rem;
+    
+    padding-top: 2rem;
+    font-family: var(--font-mono);
+    font-size: .8rem;
     line-height: 1.6;
     color: var(--color-text-secondary);
     max-width: 40ch;
