@@ -4,21 +4,25 @@ export default function StrangeForms() {
   return (
     <section className={styles.section}>
       <div className={styles.container}>
-    
+
+        <p className={`body-sm ${styles.intro}`}>
+          To us, ideas reveal themselves in strange forms.
+        </p>
 
         <ul className={styles.forms}>
-          <li>Sometimes as films.</li>
-          <li>Sometimes as photographs.</li>
-          <li>Sometimes as brands.</li>
-          <li>Sometimes as websites.</li>
-          <li>Sometimes as campaigns.</li>
-          <li>Sometimes as products.</li>
-          <li>Sometimes as entire businesses.</li>
+          <li className="display-md">Sometimes as films.</li>
+          <li className="display-md">Sometimes as photographs.</li>
+          <li className="display-md">Sometimes as brands.</li>
+          <li className="display-md">Sometimes as websites.</li>
+          <li className="display-md">Sometimes as campaigns.</li>
+          <li className="display-md">Sometimes as products.</li>
+          <li className="display-md">Sometimes as entire businesses.</li>
         </ul>
 
-        <p className={styles.outro}>
+        <p className={`body-sm ${styles.outro}`}>
           And sometimes as entirely new problems.
         </p>
+
       </div>
     </section>
   );

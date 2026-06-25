@@ -10,9 +10,71 @@
     --color-accent: #e53935;
   
     --color-border: rgba(255,255,255,.08);
+
+    /* navigation */
+
+    --nav-height: 88px;
   
-    /* Typography */
-  
+  /* ==========================================================
+   TYPOGRAPHY TOKENS
+========================================================== */
+
+/* ----------------------------------------------------------
+   FONT SIZES
+---------------------------------------------------------- */
+
+/* Display */
+
+--type-display-xl: clamp(2.5rem, 3vw, 5rem);
+--type-display-lg: clamp(2rem, 2.5vw, 4rem);
+--type-display-md: clamp(.5rem, 1vw, 2rem);
+
+/* Headings */
+
+--type-heading-lg: 1.5rem;
+--type-heading-md: 1.25rem;
+--type-heading-sm: 1.125rem;
+
+/* Body */
+
+--type-body-lg: 1.5rem;
+--type-body-md: 1.2rem;
+--type-body-sm: .9rem;
+
+/* Utility */
+
+--type-label: 1rem;
+--type-navigation: .9rem;
+--type-caption: .8rem;
+--type-meta: .75rem;
+
+
+/* ----------------------------------------------------------
+   LINE HEIGHT
+---------------------------------------------------------- */
+
+--leading-display: .95;
+--leading-heading: 1.2;
+--leading-body: 1.6;
+
+
+/* ----------------------------------------------------------
+   LETTER SPACING
+---------------------------------------------------------- */
+
+--tracking-tight: -.03em;
+--tracking-normal: 0;
+--tracking-label: .12em;
+
+
+/* ----------------------------------------------------------
+   FONT WEIGHTS
+---------------------------------------------------------- */
+
+--weight-light: 300;
+--weight-regular: 400;
+--weight-medium: 500;
+--weight-bold: 700;  
 
     /* Spacing */
   

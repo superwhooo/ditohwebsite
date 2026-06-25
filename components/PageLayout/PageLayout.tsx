@@ -1,6 +1,6 @@
 import styles from "./PageLayout.module.css";
 
-type PageLayoutProps = {
+type Props = {
   hero: React.ReactNode;
   children: React.ReactNode;
 };
@@ -8,16 +8,18 @@ type PageLayoutProps = {
 export default function PageLayout({
   hero,
   children,
-}: PageLayoutProps) {
+}: Props) {
   return (
-    <main className={styles.layout}>
-      <aside className={styles.heroColumn}>
-        {hero}
-      </aside>
+    <main className={styles.page}>
 
-      <section className={styles.contentColumn}>
+      <section className={styles.hero}>
+        {hero}
+      </section>
+
+      <section className={styles.content}>
         {children}
       </section>
+
     </main>
   );
 }

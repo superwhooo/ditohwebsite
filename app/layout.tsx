@@ -5,6 +5,7 @@ import {
 } from "next/font/google";
 
 import "./globals.css";
+import "../styles/typography.css";
 import Navigation from "@/components/Navigation/Navigation";
 
 const anybody = Anybody({

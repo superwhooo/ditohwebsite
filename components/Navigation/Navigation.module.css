@@ -62,7 +62,7 @@
     letter-spacing: 0.1em;
     text-transform: uppercase;
   
-    transition: color 0.2s ease;
+    transition: color 0.2s ease-in-out;
   }
   
   .links a:hover {

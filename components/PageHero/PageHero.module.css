@@ -1,41 +1,29 @@
 .hero {
-    min-height: 100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  max-width:750px;
+  padding-top:8rem;
+}
+      
+    .sectionLabel {
+      color: var(--color-accent);
+      padding-bottom: 1rem;
+    }
   
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    padding-top: 12rem;
-    max-width: 750px;
-  }
+    .title {
+      max-width: 15ch;
+      white-space: pre-line;
+    }
   
-  .sectionLabel {
+    .description {
+      padding-top: 2rem;
     
-    font-family: var(--font-mono);
-    font-size: 1rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--color-accent);
-    padding-bottom: 1rem;
-  }
-  
-  .title {
-    font-size: clamp(2rem, 2.5vw, 4rem);
-    font-family: var(--font-mono);
-    font-weight: 300;
-    line-height: 0.95;
-    white-space: pre-line;
-    max-width: 15ch;
-  }
-  
-  .description {
+      max-width: 40ch;
     
-    padding-top: 2rem;
-    font-family: var(--font-mono);
-    font-size: .8rem;
-    line-height: 1.6;
-    color: var(--color-text-secondary);
-    max-width: 40ch;
-    white-space: pre-line;
-  }
+      white-space: pre-line;
+    
+      color: var(--color-text-secondary);
+    }
 
   

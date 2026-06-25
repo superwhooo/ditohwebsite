@@ -1,31 +1,19 @@
-import ContactBoard from "@/components/ContactBoard/ContactBoard";
+import PageCanvas from "@/components/PageCanvas/PageCanvas";
 import PageHero from "@/components/PageHero/PageHero";
-import PageLayout from "@/components/PageLayout/PageLayout";
+import ContactBoard from "@/components/ContactBoard/ContactBoard";
 
 export default function ContactPage() {
   return (
-    <PageLayout
+    <PageCanvas
       hero={
         <PageHero
           section="CONTACT"
-          title={`Let's
-                connect.`}
-          description={`We love talking,
-                    but right now we're all ears.
-                    and ideas.
-                    and problems.
-                    and possibilities.
-
-                    Reach out,
-                    we'd love to hear about
-                    what you're working on.
-                    Pick a line,
-                    start the conversation.`}
+          title={`Let's build
+something nice.`}
+          description=""
         />
       }
-    >
-      <ContactBoard />
-    </PageLayout>
-    
+      feature={<ContactBoard />}
+    />
   );
 }

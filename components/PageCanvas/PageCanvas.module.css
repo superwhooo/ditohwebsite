@@ -1,0 +1,63 @@
+.canvas {
+    position: relative;
+  
+    width: 100%;
+  
+    height: calc(100vh - var(--nav-height));
+  
+    overflow: hidden;
+  }
+  
+  .artwork {
+    position: absolute;
+    inset: 0;
+  
+    z-index: 0;
+  
+    pointer-events: none;
+  }
+  
+  .overlay {
+    position: absolute;
+    inset: 0;
+  
+    z-index: 1;
+  }
+  
+  .content {
+    position: relative;
+  
+    z-index: 2;
+  
+    width: min(1400px, 92vw);
+  
+    height: 100%;
+  
+    margin: 0 auto;
+  
+    display: grid;
+  
+    grid-template-columns:
+      minmax(320px, 34%)
+      1fr;
+  
+    gap: 4rem;
+  }
+  
+  .hero {
+    display: flex;
+  
+    align-items: center;
+  
+    height: 100%;
+  }
+  
+  .feature {
+    display: flex;
+  
+    align-items: center;
+  
+    justify-content: center;
+  
+    height: 100%;
+  }

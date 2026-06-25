@@ -4,7 +4,7 @@ export default function HomeHero() {
   return (
     <section className={styles.hero}>
       <div className={styles.content}>
-        <h1>
+      <h1 className="display-lg">
           We ask questions.
           <br />
           We build things.
@@ -14,7 +14,7 @@ export default function HomeHero() {
           that others can't unsee.
         </h1>
 
-        <p>
+        <p className="body-sm">
           To us, ideas reveal themselves in strange forms.
         </p>
       </div>

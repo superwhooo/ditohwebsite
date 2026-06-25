@@ -1,23 +1,19 @@
-import NoticeBoard from "@/components/NoticeBoard/NoticeBoard";
-import PageLayout from "@/components/PageLayout/PageLayout";
+import PageCanvas from "@/components/PageCanvas/PageCanvas";
 import PageHero from "@/components/PageHero/PageHero";
+import NoticeBoard from "@/components/NoticeBoard/NoticeBoard";
 
 export default function AboutPage() {
   return (
-    <PageLayout
+    <PageCanvas
       hero={
         <PageHero
           section="ABOUT"
-          title={`Small team.
-                  Big curiosity.`}
-          description={`We come from different places.
-                  Different disciplines.
-                  Different obsessions.
-                  But we see the world the same way.`}
+          title={`Curiosity,
+properly applied.`}
+          description=""
         />
       }
-    >
-      <NoticeBoard />
-    </PageLayout>
+      feature={<NoticeBoard />}
+    />
   );
 }
