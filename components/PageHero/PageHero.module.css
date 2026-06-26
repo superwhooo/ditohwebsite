@@ -1,29 +1,27 @@
 .hero {
-  display:flex;
-  flex-direction:column;
-  justify-content:flex-start;
-  max-width:750px;
-  padding-top:8rem;
-}
-      
-    .sectionLabel {
-      color: var(--color-accent);
-      padding-bottom: 1rem;
-    }
-  
-    .title {
-      max-width: 15ch;
-      white-space: pre-line;
-    }
-  
-    .description {
-      padding-top: 2rem;
-    
-      max-width: 40ch;
-    
-      white-space: pre-line;
-    
-      color: var(--color-text-secondary);
-    }
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
 
-  
+  max-width: 750px;
+
+  padding-top: var(--space-3xl);
+}
+
+.hero h1 {
+  max-width: 15ch;
+  white-space: pre-line;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.75rem;
+
+  padding-top: 2rem;
+
+  max-width: 40ch;
+
+  color: var(--color-text-secondary);
+}

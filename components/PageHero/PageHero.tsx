@@ -1,31 +1,42 @@
+import { ReactNode } from "react";
 import styles from "./PageHero.module.css";
 
 type PageHeroProps = {
-  section: string;
+  label: string;
   title: string;
-  description?: string;
+  children?: ReactNode;
 };
 
 export default function PageHero({
-  section,
+  label,
   title,
-  description,
+  children,
 }: PageHeroProps) {
+
+  const lines = title.split("\n");
+
   return (
     <section className={styles.hero}>
-<span className={`label ${styles.sectionLabel}`}>
-      {section}
-      </span>
 
-      <h2 className={`display-lg ${styles.title}`}>   
-      {title}
-      </h2>
+      <p className="label">
+        {label}
+      </p>
 
-      {description && (
-        <p className={`body-sm ${styles.description}`}>
-       {description}
-        </p>
+      <h1 className="display-lg">
+        {lines.map((line, index) => (
+          <span key={index}>
+            {line}
+            {index < lines.length - 1 && <br />}
+          </span>
+        ))}
+      </h1>
+
+      {children && (
+        <div className={styles.content}>
+          {children}
+        </div>
       )}
+
     </section>
   );
 }
