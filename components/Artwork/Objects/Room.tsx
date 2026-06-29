@@ -2,43 +2,65 @@
 
 export default function Room() {
   return (
-    <svg
-      width="100%"
-      height="100%"
-      viewBox="0 0 1366 768"
-      preserveAspectRatio="xMidYMid slice"
-      style={{
-        position: "absolute",
-        inset: 0,
-        pointerEvents: "none",
-      }}
+    <g
+      id="room"
+      stroke="#666"
+      strokeWidth="2"
+      fill="none"
+      opacity={0.75}
     >
-      <g
-        stroke="#2f2f2f"
-        strokeWidth="2"
-        fill="none"
-        opacity={0.75}
-      >
-        {/* left wall */}
-        <line x1="0" y1="0" x2="340" y2="170" />
+      {/* Back wall */}
 
-        {/* right wall */}
-        <line x1="1366" y1="0" x2="1026" y2="170" />
+      <rect
+        x="170"
+        y="180"
+        width="980"
+        height="520"
+      />
 
-        {/* rear wall */}
-        <line x1="340" y1="170" x2="1026" y2="170" />
+      {/* Left wall */}
 
-        {/* left corner */}
-        <line x1="340" y1="170" x2="340" y2="650" />
+      <line
+        x1="170"
+        y1="180"
+        x2="0"
+        y2="90"
+      />
 
-        {/* right corner */}
-        <line x1="1026" y1="170" x2="1026" y2="650" />
+      <line
+        x1="170"
+        y1="700"
+        x2="0"
+        y2="760"
+      />
 
-        {/* floor */}
-        <line x1="0" y1="768" x2="340" y2="650" />
-        <line x1="1366" y1="768" x2="1026" y2="650" />
-        <line x1="340" y1="650" x2="1026" y2="650" />
-      </g>
-    </svg>
+      {/* Right wall */}
+
+      <line
+        x1="1150"
+        y1="180"
+        x2="1366"
+        y2="90"
+      />
+
+      <line
+        x1="1150"
+        y1="700"
+        x2="1366"
+        y2="760"
+      />
+
+      {/* Desk Plane */}
+
+      <path
+        d="
+          M 120 700
+          L 1195 700
+          L 1366 760
+          L 0 760
+          Z
+        "
+      />
+    </g>
   );
 }

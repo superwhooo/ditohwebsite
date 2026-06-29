@@ -1,6 +1,6 @@
 export { default as Grid } from "./Grid";
 export { default as Room } from "./Room";
-export { default as Desk } from "./Desk";
+export { default as Desk } from "../Groups/Desk";
 
 export { default as Frame } from "./Frame";
 export { default as Tape } from "./Tape";
