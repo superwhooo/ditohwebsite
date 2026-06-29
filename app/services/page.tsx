@@ -1,5 +1,4 @@
 import Navigation from "@/components/Navigation/Navigation";
-import PageLayout from "@/components/PageLayout/PageLayout";
 import PageCanvas from "@/components/PageCanvas/PageCanvas";
 
 import Artwork from "@/components/Artwork/Artwork";
@@ -14,39 +13,26 @@ export default function ServicesPage() {
     <>
       <Navigation />
 
-      <PageLayout>
-        <PageCanvas
-          artwork={
-            <Artwork>
-              <ServicesScene />
-            </Artwork>
-          }
-          hero={
-            <PageHero
-              label="SERVICES"
-              title={`Our tools.
+      <PageCanvas
+        artwork={
+          <Artwork>
+            <ServicesScene />
+          </Artwork>
+        }
+        hero={
+          <PageHero
+            label="SERVICES"
+            title={`Our tools.
 Your advantage.`}
-            >
-              <p className="body">
-                Different tools.
-              </p>
-
-              <p className="body">
-                Different minds.
-              </p>
-
-              <p className="body">
-                One objective.
-              </p>
-
-              <p className="body">
-                Build what matters.
-              </p>
-            </PageHero>
-          }
-          feature={<ToolGrid />}
-        />
-      </PageLayout>
+          >
+            <p className="body">Different tools.</p>
+            <p className="body">Different minds.</p>
+            <p className="body">One objective.</p>
+            <p className="body">Build what matters.</p>
+          </PageHero>
+        }
+        feature={<ToolGrid />}
+      />
     </>
   );
 }

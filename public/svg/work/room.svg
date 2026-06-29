@@ -1,0 +1,59 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 1366 768"
+    fill="none"
+>
+
+    <!-- ROOM -->
+
+    <g id="room">
+
+        <!-- Back Wall -->
+        <path
+            id="back-wall"
+            d="
+                M260 90
+                L1106 90
+                L1106 610
+                L260 610
+                Z"
+        />
+
+        <!-- Left Wall -->
+        <path
+            id="left-wall"
+            d="
+                M0 0
+                L260 90
+                L260 610
+                L0 768
+                Z"
+        />
+
+        <!-- Right Wall -->
+        <path
+            id="right-wall"
+            d="
+                M1106 90
+                L1366 0
+                L1366 768
+                L1106 610
+                Z"
+        />
+
+        <!-- Desk -->
+        <path
+            id="desk"
+            d="
+                M0 610
+                L260 610
+                L1106 610
+                L1366 610
+                L1366 768
+                L0 768
+                Z"
+        />
+
+    </g>
+
+</svg>

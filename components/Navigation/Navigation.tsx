@@ -21,6 +21,7 @@ export default function Navigation() {
         <Link href="/work">Work</Link>
         <Link href="/about">About</Link>
         <Link href="/contact">Contact</Link>
+        <Link href="/playground">Playground</Link>
       </div>
     </nav>
   );

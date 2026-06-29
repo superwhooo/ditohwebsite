@@ -1,5 +1,4 @@
 import Navigation from "@/components/Navigation/Navigation";
-import PageLayout from "@/components/PageLayout/PageLayout";
 import PageCanvas from "@/components/PageCanvas/PageCanvas";
 
 import Artwork from "@/components/Artwork/Artwork";
@@ -15,22 +14,20 @@ export default function HomePage() {
     <>
       <Navigation />
 
-      <PageLayout>
-        <PageCanvas
-          artwork={
-            <Artwork>
-              <HomeScene />
-            </Artwork>
-          }
-          hero={<HomeHero />}
-          feature={
-            <>
-              <StrangeForms />
-              <CurrentBuildStatus />
-            </>
-          }
-        />
-      </PageLayout>
+      <PageCanvas
+        artwork={
+          <Artwork>
+            <HomeScene />
+          </Artwork>
+        }
+        hero={<HomeHero />}
+        feature={
+          <>
+            <StrangeForms />
+            <CurrentBuildStatus />
+          </>
+        }
+      />
     </>
   );
 }
