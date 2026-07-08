@@ -1,0 +1,210 @@
+.toolbar {
+    position: absolute;
+  
+    /* centred under the paper */
+    left: 50%;
+    bottom:2rem;
+    transform: translateX(-50%);
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  
+    z-index: 40;
+    pointer-events: none;
+  }
+  
+  /* ========================================= */
+  /* SECONDARY BAR                             */
+  /* ========================================= */
+  
+  .secondary {
+    pointer-events: auto;
+  
+    min-width: 360px;
+    height: 54px;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .6rem;
+  
+    padding: 0 .9rem;
+  
+    border-radius: 999px;
+  
+    background: rgba(16,16,16,.94);
+  
+    border: 1px solid rgba(255,255,255,.08);
+  
+    backdrop-filter: blur(18px);
+  
+    box-shadow:
+      0 18px 40px rgba(0,0,0,.45);
+  
+    transition:
+      .28s ease;
+  }
+  
+  /* ========================================= */
+  /* PRIMARY BAR                               */
+  /* ========================================= */
+  
+  .primary {
+    pointer-events: auto;
+  
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+  
+    padding: .45rem;
+  
+    border-radius: 999px;
+  
+    backdrop-filter: blur(18px);
+  
+    box-shadow: 0 18px 40px rgba(0,0,0,.45);
+  
+    transition: .28s ease;
+  }  
+  /* ========================================= */
+  /* BUTTONS                                   */
+  /* ========================================= */
+  
+  .button {
+    width: 46px;
+    height: 46px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    border: none;
+    border-radius: 999px;
+  
+    background: rgba(255,255,255,.03);
+    color: rgba(255,255,255,.72);
+  
+    cursor: pointer;
+  
+    transition:
+      background .2s ease,
+      color .2s ease,
+      transform .18s ease,
+      box-shadow .22s ease;
+  }
+  
+  .button:hover {
+    background: rgba(255,255,255,.08);
+    transform: rotate(-2deg) scale(1.05);
+    color: white;
+  
+    transform: translateY(-2px);
+  }
+
+  .button svg {
+    transition: transform .18s ease;
+}
+  
+  .button:active {
+    transform: translateY(0);
+  }
+  /* ========================================= */
+  /* ACTIVE                                    */
+  /* ========================================= */
+  .active {
+    background: white;
+    color: #111;
+  
+    box-shadow:
+      0 6px 18px rgba(255,255,255,.08),
+      inset 0 0 0 1px rgba(255,255,255,.08);
+  }
+  
+  .active svg{
+  
+      color:#111;
+  }
+  
+  .label{
+  
+      font-size:.82rem;
+  
+      letter-spacing:.12em;
+  
+      text-transform:uppercase;
+  }
+  
+  /* ========================================= */
+  /* SECONDARY OPTIONS                         */
+  /* ========================================= */
+  
+  .option{
+  
+      min-width:42px;
+      height:38px;
+  
+      padding:0 12px;
+  
+      border-radius:999px;
+  
+      background:transparent;
+  
+      color:rgba(255,255,255,.65);
+  
+      border:none;
+  
+      cursor:pointer;
+  
+      transition:.22s;
+  }
+  
+  .option:hover{
+  
+      background:rgba(255,255,255,.08);
+  
+      color:white;
+  }
+  
+  .optionActive{
+  
+      background:white;
+  
+      color:#111;
+  
+      font-weight:600;
+  }
+  
+  /* ========================================= */
+  /* RESPONSIVE                                */
+  /* ========================================= */
+  
+  @media(max-width:900px){
+  
+  .secondary{
+  
+      min-width:300px;
+  }
+  
+  }
+  
+  @media(max-width:700px){
+  
+  .secondary{
+  
+      min-width:250px;
+  }
+  
+  .primary{
+  
+      gap:.15rem;
+  }
+  
+  .button{
+  
+      width:42px;
+      height:42px;
+  }
+  
+  }

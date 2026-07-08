@@ -1,0 +1,58 @@
+{
+    "name": "Desk Lamp",
+  
+    "root": "lamp",
+  
+    "bones": [
+  
+      {
+        "id":"base",
+        "parent":null,
+        "pivot":[512,860],
+        "rotation":[-180,180]
+      },
+  
+      {
+        "id":"baseJoint",
+        "parent":"base",
+        "pivot":[512,740],
+        "rotation":[-90,90]
+      },
+  
+      {
+        "id":"lowerArm",
+        "parent":"baseJoint",
+        "pivot":[512,740],
+        "rotation":[-80,80]
+      },
+  
+      {
+        "id":"elbow",
+        "parent":"lowerArm",
+        "pivot":[512,540],
+        "rotation":[-150,150]
+      },
+  
+      {
+        "id":"upperArm",
+        "parent":"elbow",
+        "pivot":[512,540],
+        "rotation":[-120,120]
+      },
+  
+      {
+        "id":"shadeJoint",
+        "parent":"upperArm",
+        "pivot":[524,340],
+        "rotation":[-60,60]
+      },
+  
+      {
+        "id":"shade",
+        "parent":"shadeJoint",
+        "pivot":[524,340],
+        "rotation":[-50,50]
+      }
+  
+    ]
+  }

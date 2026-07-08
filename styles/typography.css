@@ -1,113 +1,138 @@
 /* ==========================================================
-   DITOH TYPOGRAPHY SYSTEM
-   Version 1.0
+   DITOH DESIGN SYSTEM
+   Typography v1.0
 ========================================================== */
 
 
- /* ==========================================================
-   DISPLAY
+/* ==========================================================
+   BRAND
 ========================================================== */
 
-.display-xl {
-    font-family: var(--font-mono);
-    font-size: var(--type-display-xl);
-    font-weight: var(--weight-light);
-    line-height: var(--leading-display);
-    letter-spacing: var(--tracking-tight);
-  }
-  
-  .display-lg {
-    font-family: var(--font-mono);
-    font-size: var(--type-display-lg);
-    font-weight: var(--weight-light);
-    line-height: var(--leading-display);
-    letter-spacing: var(--tracking-tight);
-  }
-  
-  .display-md {
-    font-family: var(--font-mono);
-    font-size: var(--type-display-md);
-    font-weight: var(--weight-light);
-    line-height: var(--leading-display);
-  }
-  
-  
-  /* ==========================================================
+.brand {
+  font-family: var(--font-brand);
+}
+
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+.hero {
+  font-family: var(--font-editorial);
+
+  font-size: clamp(1.5rem, 2vw, 2.5rem);
+  font-weight: 300;
+
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+}
+
+/* ==========================================================
    HEADINGS
 ========================================================== */
 
-.heading-lg {
-    font-family: var(--font-mono);
-    font-size: var(--type-heading-lg);
-    font-weight: var(--weight-light);
-    line-height: var(--leading-heading);
-  }
-  
-  .heading-md {
-    font-family: var(--font-mono);
-    font-size: var(--type-heading-md);
-    font-weight: var(--weight-light);
-    line-height: var(--leading-heading);
-  }
-  
-  .heading-sm {
-    font-family: var(--font-mono);
-    font-size: var(--type-heading-sm);
-    font-weight: var(--weight-regular);
-    line-height: var(--leading-heading);
-  }
-  
-  
-  /* ==========================================================
+.heading {
+  font-family: var(--font-editorial);
+
+  font-size: 1rem;
+  font-weight: 700;
+
+  line-height: 1.3;
+}
+
+.subheading {
+  font-family: var(--font-editorial);
+
+  font-size: var(--font-size-subheading);
+  font-weight: var(--weight-regular);
+
+  line-height: var(--line-height-heading);
+}
+
+
+/* ==========================================================
    BODY
 ========================================================== */
 
-.body-lg {
-    font-family: var(--font-body);
-    font-size: var(--type-body-lg);
-    line-height: var(--leading-body);
-  }
-  
-  .body {
-    font-family: var(--font-body);
-    font-size: var(--type-body-md);
-    line-height: var(--leading-body);
-  }
-  
-  .body-sm {
-    font-family: var(--font-body);
-    font-size: var(--type-body-sm);
-    line-height: var(--leading-body);
-  }
-  
-  
-  /* ==========================================================
-   UTILITY
+.lead {
+  font-family: var(--font-editorial);
+
+  font-size: .8rem;
+  font-weight: 400;
+
+  line-height: 1.45;
+}
+
+.body {
+  font-family: var(--font-editorial);
+
+  font-size: 0.8rem;
+  font-weight: 400;
+
+  line-height: 1.45;
+}
+
+.small {
+  font-family: var(--font-editorial);
+
+  font-size: var(--font-size-small);
+  font-weight: var(--weight-regular);
+
+  line-height: var(--line-height-body);
+}
+
+
+/* ==========================================================
+   SPECIAL
 ========================================================== */
 
+.keyword {
+  font-family: var(--font-editorial);
+
+  font-size: 1.5rem;
+  font-weight: 300;
+
+  line-height: 1;
+}
+
+
+/* ==========================================================
+   INTERFACE
+========================================================== */
+
+.navigation {
+  font-family: var(--font-ui);
+
+  font-size: var(--font-size-navigation);
+  font-weight: var(--weight-medium);
+
+  letter-spacing: var(--tracking-label);
+
+  text-transform: uppercase;
+}
+
 .label {
-    font-family: var(--font-mono);
-    font-size: var(--type-label);
-  
-    letter-spacing: var(--tracking-label);
-    text-transform: uppercase;
-  }
-  
-  .navigation {
-    font-family: var(--font-body);
-  
-    font-size: var(--type-navigation);
-  
-    letter-spacing: var(--tracking-label);
-    text-transform: uppercase;
-  }
-  
-  .caption {
-    font-family: var(--font-body);
-    font-size: var(--type-caption);
-  }
-  
-  .meta {
-    font-family: var(--font-mono);
-    font-size: var(--type-meta);
-  }
+  font-family: var(--font-ui);
+
+  font-size: var(--font-size-label);
+
+  letter-spacing: var(--tracking-label);
+
+  text-transform: uppercase;
+}
+
+.caption {
+  font-family: var(--font-ui);
+
+  font-size: var(--font-size-caption);
+}
+
+
+/* ==========================================================
+   LINKS
+========================================================== */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

@@ -1,11 +1,5 @@
-import Navigation from "@/components/Navigation/Navigation";
-import PlaygroundScene from "@/components/Artwork/Scenes/PlaygroundScene";
+import SceneBuilder from "@/components/Artwork/Builder/SceneBuilder";
 
 export default function PlaygroundPage() {
-  return (
-    <>
-      <Navigation />
-      <PlaygroundScene />
-    </>
-  );
+  return <SceneBuilder />;
 }

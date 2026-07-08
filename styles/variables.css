@@ -1,88 +1,83 @@
 :root {
-    /* Colors */
-  
-    --color-bg: #0e0e0e;
-    --color-surface: #171717;
-  
-    --color-text: #f5f5f5;
-    --color-muted: #8d8d8d;
-  
-    --color-accent: #e53935;
-  
-    --color-border: rgba(255,255,255,.08);
 
-    /* navigation */
-
-    --nav-height: 88px;
-  
-  /* ==========================================================
-   TYPOGRAPHY TOKENS
-========================================================== */
-
-/* ----------------------------------------------------------
-   FONT SIZES
----------------------------------------------------------- */
-
-/* Display */
-
---type-display-xl: clamp(2.5rem, 3vw, 5rem);
---type-display-lg: clamp(2rem, 2.5vw, 4rem);
---type-display-md: clamp(.5rem, 1vw, 2rem);
-
-/* Headings */
-
---type-heading-lg: 1.5rem;
---type-heading-md: 1.25rem;
---type-heading-sm: 1.125rem;
-
-/* Body */
-
---type-body-lg: 1.5rem;
---type-body-md: 1.2rem;
---type-body-sm: .9rem;
-
-/* Utility */
-
---type-label: 1rem;
---type-navigation: .9rem;
---type-caption: .8rem;
---type-meta: .75rem;
-
-
-/* ----------------------------------------------------------
-   LINE HEIGHT
----------------------------------------------------------- */
-
---leading-display: .95;
---leading-heading: 1.2;
---leading-body: 1.6;
-
-
-/* ----------------------------------------------------------
-   LETTER SPACING
----------------------------------------------------------- */
-
---tracking-tight: -.03em;
---tracking-normal: 0;
---tracking-label: .12em;
-
-
-/* ----------------------------------------------------------
-   FONT WEIGHTS
----------------------------------------------------------- */
-
---weight-light: 300;
---weight-regular: 400;
---weight-medium: 500;
---weight-bold: 700;  
-
-    /* Spacing */
-  
-    --space-xs: .5rem;
-    --space-sm: 1rem;
-    --space-md: 2rem;
-    --space-lg: 4rem;
-    --space-xl: 8rem;
-  
-    --max-width: 1440px;
-  }
+   /* ==========================================================
+      DITOH DESIGN SYSTEM
+      Variables v1.0
+   ========================================================== */
+ 
+ 
+   /* ==========================================================
+      COLOURS
+   ========================================================== */
+ 
+   --color-bg: #0e0e0e;
+   --color-surface: #171717;
+ 
+   --color-text: #f5f5f5;
+   --color-text-secondary: rgba(255,255,255,.78);
+   --color-text-muted: rgba(255,255,255,.56);
+ 
+   --color-accent: #EF4136;
+ 
+   --color-border: rgba(255,255,255,.08);
+ 
+ 
+   /* ==========================================================
+      FONTS
+   ========================================================== */
+ 
+   --font-brand: var(--font-display);
+   --font-ui: var(--font-body);
+   --font-editorial: var(--font-mono);
+ 
+ 
+   /* ==========================================================
+      TYPOGRAPHY
+   ========================================================== */
+ 
+   --font-size-hero: clamp(2.4rem, 2.8vw, 4rem);
+ 
+   --font-size-heading: 1.35rem;
+   --font-size-subheading: 1.1rem;
+ 
+   --font-size-lead: 1rem;
+   --font-size-body: .92rem;
+   --font-size-small: .82rem;
+ 
+   --font-size-keyword: 1.1rem;
+ 
+   --font-size-navigation: .88rem;
+   --font-size-label: .75rem;
+   --font-size-caption: .8rem;
+ 
+   --line-height-hero: 1.02;
+   --line-height-heading: 1.2;
+   --line-height-body: 1.55;
+ 
+   --tracking-hero: -.03em;
+   --tracking-heading: -.015em;
+   --tracking-body: 0;
+   --tracking-label: .14em;
+ 
+   --weight-light: 300;
+   --weight-regular: 400;
+   --weight-medium: 500;
+   --weight-bold: 700;
+ 
+ 
+   /* ==========================================================
+      LAYOUT
+   ========================================================== */
+ 
+   --nav-height: 88px;
+ 
+   --space-xs: .5rem;
+   --space-sm: 1rem;
+   --space-md: 2rem;
+   --space-lg: 4rem;
+   --space-xl: 8rem;
+ 
+   --max-width: 1440px;
+   --hero-width: 24rem;
+ 
+ }

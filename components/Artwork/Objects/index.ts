@@ -1,4 +1,4 @@
-export { default as Grid } from "./Grid";
+export { default as Grid } from "../Builder/Grid";
 export { default as Room } from "./Room";
 export { default as Desk } from "../Groups/Desk";
 

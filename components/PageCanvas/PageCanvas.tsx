@@ -1,32 +1,49 @@
+"use client";
+
 import styles from "./PageCanvas.module.css";
 
+import { useSketch } from "@/components/Sketch";
+import {
+  SketchCanvas,
+  SketchToolbar,
+} from "@/components/Sketch";
+
 type PageCanvasProps = {
-  artwork?: React.ReactNode;
   hero: React.ReactNode;
-  feature?: React.ReactNode;
+  feature: React.ReactNode;
 };
 
 export default function PageCanvas({
-  artwork,
   hero,
   feature,
 }: PageCanvasProps) {
+  const sketch = useSketch();
+
   return (
     <section className={styles.canvas}>
-      <div className={styles.artwork}>
-        {artwork}
-      </div>
-
-      <div className={styles.overlay} />
-
       <div className={styles.content}>
+
         <aside className={styles.hero}>
           {hero}
         </aside>
 
-        <section className={styles.feature}>
+        <div className={styles.stage}>
+
           {feature}
-        </section>
+
+          <SketchToolbar
+  tool={sketch.tool}
+  setTool={sketch.setTool}
+  clear={sketch.clear}
+/>
+</div>
+
+          <div className={styles.paper}>
+            <SketchCanvas sketch={sketch} />
+          </div>
+
+      
+
       </div>
     </section>
   );

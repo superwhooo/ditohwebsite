@@ -1,6 +1,6 @@
 "use client";
 
-import { SceneObjectProps } from "./types";
+import type { SceneObjectProps } from "../Builder/types";
 
 export default function Frame({
   x,

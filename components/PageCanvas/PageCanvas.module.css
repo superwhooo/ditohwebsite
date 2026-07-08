@@ -1,63 +1,133 @@
+
+
 .canvas {
-    position: relative;
+
   
-    width: 100%;
-  
-    height: calc(100vh - var(--nav-height));
-  
-    overflow: hidden;
-  }
-  
-  .artwork {
-    position: absolute;
-    inset: 0;
-  
-    z-index: 0;
-  
-    pointer-events: none;
-  }
-  
-  .overlay {
-    position: absolute;
-    inset: 0;
-  
-    z-index: 1;
-  }
-  
-  .content {
-    position: relative;
-  
-    z-index: 2;
-  
-    width: min(1400px, 92vw);
-  
-    height: 100%;
-  
-    margin: 0 auto;
-  
-    display: grid;
-  
-    grid-template-columns:
-      minmax(320px, 34%)
-      1fr;
-  
-    gap: 4rem;
-  }
-  
-  .hero {
-    display: flex;
-  
-    align-items: center;
-  
-    height: 100%;
-  }
-  
-  .feature {
-    display: flex;
-  
-    align-items: center;
-  
-    justify-content: center;
-  
-    height: 100%;
-  }
+  /* ==========================================================
+     ART DIRECTION CONTROLS
+  ========================================================== */
+
+  --hero-width:250px;
+
+  --image-scale: 130%;
+  --image-x: -22%;
+  --image-y: -10%;
+
+  --hero-left: 2rem;
+  --hero-top: 3rem;
+
+  --stage-left: 300px;
+
+  --paper-left: 33%;
+  --paper-top:7%;
+
+  --paper-width: 57%;
+  --paper-height: 67.5%;
+
+  --paper-radius: 1px;
+
+  height: calc(100vh - var(--nav-height));
+  overflow: hidden;
+
+  background: var(--color-bg);
+
+  padding:
+    calc(var(--nav-height) + 1rem)
+    2rem
+    1rem;
+
+  position: relative;
+}
+
+.content {
+  position: relative;
+
+  width: 100%;
+  max-width: 1800px;
+  height: 100%;
+
+  margin: 0 auto;
+}
+
+.hero {
+  position: absolute;
+  z-index: 20;
+
+  left: var(--hero-left);
+  top: var(--hero-top);
+
+  width: var(--hero-width);
+
+  display: flex;
+  flex-direction: column;
+}
+
+.stage {
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+
+  left: var(--stage-left);
+  right: 0;
+
+  overflow: visible;
+}
+
+/* PAPER */
+
+.paper {
+  position: absolute;
+
+  left: var(--paper-left);
+  top: var(--paper-top);
+
+  width: var(--paper-width);
+  height: var(--paper-height);
+
+  border-radius: var(--paper-radius);
+
+  overflow: hidden;
+
+  z-index: 5;
+}
+
+
+
+.stage img {
+  position: absolute;
+
+  top: var(--image-y);
+  left: var(--image-x);
+
+  width: var(--image-scale);
+  height: auto;
+
+  max-width: none;
+
+  display: block;
+}
+
+.stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      to left,
+      rgba(10,10,10,0) 95%,
+      rgba(10,10,10,.08) 20%,
+      rgba(10,10,10,.20)  95%,
+      rgba(10,10,10,.95) 100%
+    ),
+    radial-gradient(
+      ellipse at center,
+      rgba(0,0,0,0) 75%,
+      rgba(0,0,0,.05) 100%,
+      rgba(0,0,0,.12) 10%,
+      rgba(0,0,0,.35) 100%
+    );
+}
+

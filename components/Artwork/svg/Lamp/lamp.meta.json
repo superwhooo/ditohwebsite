@@ -1,0 +1,29 @@
+{
+    "name":"Desk Lamp",
+
+    "category":"Lighting",
+
+    "style":"Industrial",
+
+    "version":"1.0",
+
+    "author":"DITOH",
+
+    "tags":[
+        "lamp",
+        "lighting",
+        "desk",
+        "office",
+        "study",
+        "industrial"
+    ],
+
+    "scale":1,
+
+    "boundingBox":[
+        310,
+        220,
+        710,
+        900
+    ]
+}
